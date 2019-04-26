@@ -1,0 +1,1 @@
+El proposito de este proyecto fue utilizar App engine para desplegar un proyecto utilizndo Symfony 4, sin embargo no ha sido posible por las políticas de registro de tarjeta de crédito que mantiene App engine. Mas detalles en 
